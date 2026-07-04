@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://-5652c645.zappy5.app
+https://example.com
 גלו את שוק המסחר האלקטרוני הטוב ביותר – פלטפורמה קהילתית לקנייה ומכירה של פריטים יד שנייה. הצטרפו עכשיו לחוויית מסחר חכמה ומשתלמת!
 
 ### איך זה עובד
-https://-5652c645.zappy5.app/how-it-works
+https://example.com/how-it-works
 רוצים לדעת איך להפוך פריטים להזדמנות? המדריך המהיר למסחר אלקטרוני קהילתי – מפרסום מוצר ועד השלמת עסקה. התחילו לסחור עוד היום!
 
 ### ערכי הקהילה
-https://-5652c645.zappy5.app/community-values
+https://example.com/community-values
 הכירו את ערכי הקהילה שמניעים את השוק האלקטרוני שלנו – אמון, שקיפות ותמיכה הדדית. הצטרפו למרחב מסחרי עם נשמה ועתיד מבטיח!
 
 ### שאלות נפוצות
-https://-5652c645.zappy5.app/faq
+https://example.com/faq
 יש לכם שאלות על קנייה ומכירה בפלטפורמה? מצאו תשובות ברורות לשאלות נפוצות על השוק האלקטרוני המוביל. היכנסו וקבלו את כל המידע!
 
 ### צור קשר
-https://-5652c645.zappy5.app/contact
+https://example.com/contact
 צריכים עזרה או רוצים לשתף רעיון? צרו קשר עם צוות השוק האלקטרוני הטוב ביותר. אנחנו כאן כדי להפוך את חוויית המסחר שלכם למושלמת!
 
 ### Products
-https://-5652c645.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - עסק של אורי
 
 ### Cart
-https://-5652c645.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-5652c645.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-5652c645.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-5652c645.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-5652c645.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-5652c645.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - עסק של אורי
 
 ### Category
-https://-5652c645.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - עסק של אורי
 
 ### תודה רבה - פנייתך התקבלה
-https://-5652c645.zappy5.app/thank-you
+https://example.com/thank-you
 תודה שפנית אלינו. פנייתך אל זירת מסחר B2B אלקטרונית התקבלה בהצלחה במערכת שלנו ונחזור אליך בהקדם האפשרי.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-5652c645.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-5652c645.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-5652c645.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -101,8 +101,8 @@ E-commerce Marketplace
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-5652c645.zappy5.app/sitemap.xml
-- Robots: https://-5652c645.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-5652c645.zappy5.app/llms-full.txt
-- Products (JSON): https://-5652c645.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-5652c645.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

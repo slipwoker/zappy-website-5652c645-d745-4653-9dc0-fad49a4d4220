@@ -2,13 +2,13 @@
 
 An online marketplace platform similar to a physical supermarket or bazaar, where regular people can list and sell their own items to other users. The concept revolves around a community-driven buy-and-sell experience, enabling peer-to-peer commerce in a structured, accessible online environment.
 
-Source: https://-5652c645.zappy5.app
+Source: https://example.com
 
 ---
 
 ## קנה ומכור בקהילה הכי שווה — עסק של אורי
 
-URL: https://-5652c645.zappy5.app
+URL: https://example.com
 Description: גלו את שוק המסחר האלקטרוני הטוב ביותר – פלטפורמה קהילתית לקנייה ומכירה של פריטים יד שנייה. הצטרפו עכשיו לחוויית מסחר חכמה ומשתלמת!
 
 קנה ומכור בקהילה הכי שווה — עסק של אורי
@@ -486,7 +486,7 @@ Description: גלו את שוק המסחר האלקטרוני הטוב ביות�
 
 ## הדרך הקלה לסחור חכם אונליין — עסק של אורי
 
-URL: https://-5652c645.zappy5.app/how-it-works
+URL: https://example.com/how-it-works
 Description: רוצים לדעת איך להפוך פריטים להזדמנות? המדריך המהיר למסחר אלקטרוני קהילתי – מפרסום מוצר ועד השלמת עסקה. התחילו לסחור עוד היום!
 
 הדרך הקלה לסחור חכם אונליין — עסק של אורי
@@ -1022,7 +1022,7 @@ Description: רוצים לדעת איך להפוך פריטים להזדמנות
 
 ## בונים שוק הוגן ואמין ביחד — עסק של אורי
 
-URL: https://-5652c645.zappy5.app/community-values
+URL: https://example.com/community-values
 Description: הכירו את ערכי הקהילה שמניעים את השוק האלקטרוני שלנו – אמון, שקיפות ותמיכה הדדית. הצטרפו למרחב מסחרי עם נשמה ועתיד מבטיח!
 
 בונים שוק הוגן ואמין ביחד — עסק של אורי
@@ -1485,7 +1485,7 @@ Description: הכירו את ערכי הקהילה שמניעים את השוק 
 
 ## כל התשובות להתחלה מהירה — עסק של אורי
 
-URL: https://-5652c645.zappy5.app/faq
+URL: https://example.com/faq
 Description: יש לכם שאלות על קנייה ומכירה בפלטפורמה? מצאו תשובות ברורות לשאלות נפוצות על השוק האלקטרוני המוביל. היכנסו וקבלו את כל המידע!
 
 כל התשובות להתחלה מהירה — עסק של אורי
@@ -1885,7 +1885,7 @@ Description: יש לכם שאלות על קנייה ומכירה בפלטפור�
 
 ## דברו איתנו – השוק שלכם מחכה — עסק של אורי
 
-URL: https://-5652c645.zappy5.app/contact
+URL: https://example.com/contact
 Description: צריכים עזרה או רוצים לשתף רעיון? צרו קשר עם צוות השוק האלקטרוני הטוב ביותר. אנחנו כאן כדי להפוך את חוויית המסחר שלכם למושלמת!
 
 דברו איתנו – השוק שלכם מחכה — עסק של אורי
@@ -2276,7 +2276,7 @@ Description: צריכים עזרה או רוצים לשתף רעיון? צרו �
 
 ## מוצרים
 
-URL: https://-5652c645.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - עסק של אורי
 
 מוצרים - עסק של אורי
@@ -2536,7 +2536,7 @@ Description: המוצרים שלנו - עסק של אורי
 
 ## עגלת קניות
 
-URL: https://-5652c645.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - עסק של אורי
@@ -2772,7 +2772,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-5652c645.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - עסק של אורי
@@ -3194,7 +3194,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-5652c645.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - עסק של אורי
@@ -3437,7 +3437,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-5652c645.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - עסק של אורי
@@ -3835,7 +3835,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-5652c645.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - עסק של אורי
@@ -4095,7 +4095,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-5652c645.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - עסק של אורי
@@ -4384,7 +4384,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-5652c645.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - עסק של אורי
 
 פרטי המוצר - עסק של אורי
@@ -4622,7 +4622,7 @@ Description: פרטי המוצר - עסק של אורי
 
 ## מוצרים
 
-URL: https://-5652c645.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - עסק של אורי
 
 מוצרים - עסק של אורי
@@ -4884,7 +4884,7 @@ Description: מוצרים - עסק של אורי
 
 ## מדיניות פרטיות
 
-URL: https://-5652c645.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5165,7 +5165,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-5652c645.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5455,7 +5455,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-5652c645.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5764,7 +5764,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה - פנייתך התקבלה
 
-URL: https://-5652c645.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה שפנית אלינו. פנייתך אל זירת מסחר B2B אלקטרונית התקבלה בהצלחה במערכת שלנו ונחזור אליך בהקדם האפשרי.
 
 תודה רבה - פנייתך התקבלה
