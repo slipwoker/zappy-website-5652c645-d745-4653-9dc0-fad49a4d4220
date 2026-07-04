@@ -1,0 +1,108 @@
+# עסק של אורי — Generative Engine Optimization Map
+
+> An online marketplace platform similar to a physical supermarket or bazaar, where regular people can list and sell their own items to other users. The concept revolves around a community-driven buy-and-sell experience, enabling peer-to-peer commerce in a structured, accessible online environment.
+
+---
+
+## Pages
+
+### בית
+https://-5652c645.zappy5.app
+גלו את שוק המסחר האלקטרוני הטוב ביותר – פלטפורמה קהילתית לקנייה ומכירה של פריטים יד שנייה. הצטרפו עכשיו לחוויית מסחר חכמה ומשתלמת!
+
+### איך זה עובד
+https://-5652c645.zappy5.app/how-it-works
+רוצים לדעת איך להפוך פריטים להזדמנות? המדריך המהיר למסחר אלקטרוני קהילתי – מפרסום מוצר ועד השלמת עסקה. התחילו לסחור עוד היום!
+
+### ערכי הקהילה
+https://-5652c645.zappy5.app/community-values
+הכירו את ערכי הקהילה שמניעים את השוק האלקטרוני שלנו – אמון, שקיפות ותמיכה הדדית. הצטרפו למרחב מסחרי עם נשמה ועתיד מבטיח!
+
+### שאלות נפוצות
+https://-5652c645.zappy5.app/faq
+יש לכם שאלות על קנייה ומכירה בפלטפורמה? מצאו תשובות ברורות לשאלות נפוצות על השוק האלקטרוני המוביל. היכנסו וקבלו את כל המידע!
+
+### צור קשר
+https://-5652c645.zappy5.app/contact
+צריכים עזרה או רוצים לשתף רעיון? צרו קשר עם צוות השוק האלקטרוני הטוב ביותר. אנחנו כאן כדי להפוך את חוויית המסחר שלכם למושלמת!
+
+### Products
+https://-5652c645.zappy5.app/products
+המוצרים שלנו - עסק של אורי
+
+### Cart
+https://-5652c645.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-5652c645.zappy5.app/checkout
+תשלום
+
+### Login
+https://-5652c645.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-5652c645.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-5652c645.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-5652c645.zappy5.app/product/:slug
+פרטי המוצר - עסק של אורי
+
+### Category
+https://-5652c645.zappy5.app/category/:slug
+מוצרים - עסק של אורי
+
+### תודה רבה - פנייתך התקבלה
+https://-5652c645.zappy5.app/thank-you
+תודה שפנית אלינו. פנייתך אל זירת מסחר B2B אלקטרונית התקבלה בהצלחה במערכת שלנו ונחזור אליך בהקדם האפשרי.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-5652c645.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-5652c645.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-5652c645.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About עסק של אורי
+An online marketplace platform similar to a physical supermarket or bazaar, where regular people can list and sell their own items to other users. The concept revolves around a community-driven buy-and-sell experience, enabling peer-to-peer commerce in a structured, accessible online environment.
+
+## Target Audience
+- קונים ומוכרים פרטיים
+- בעלי עסקים קטנים
+- צרכנים בעלי מודעות סביבתית
+
+## Industry
+E-commerce Marketplace
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-5652c645.zappy5.app/sitemap.xml
+- Robots: https://-5652c645.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-5652c645.zappy5.app/llms-full.txt
+- Products (JSON): https://-5652c645.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-5652c645.zappy5.app/product-feed.xml
